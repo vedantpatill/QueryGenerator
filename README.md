@@ -1,0 +1,2 @@
+# QueryGenerator
+Created with CodeSandbox
